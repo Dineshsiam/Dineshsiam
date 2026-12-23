@@ -1,19 +1,19 @@
-<h1 align="center">Hi 👋, I'm Dinesh S</h1>
-<h3 align="center">An Electronics and Communication Engineering student passionate about IoT, full-stack web development, and competitive coding 🚀</h3>
+<h1 align="center">Hi , I'm Dinesh S</h1>
+<h3 align="center">An Electronics and Communication Engineering student passionate about IoT, full-stack web development, and competitive coding </h3>
 
 ---
 
-## 💫 About Me:
-- 🔭 I’m currently working on: **Embedded Systems, Java DSA, and MERN Stack Projects**
-- 👯 I’m looking to collaborate on: **Open Source IoT & Web Projects**
-- 🤝 I’m looking for help with: **Advanced Java, React Animations, and Competitive Programming**
-- 🌱 I’m currently learning: **Spring Boot, Next.js 14, and System Design**
-- 💬 Ask me about: **C, Java, Web Development, Arduino, or anything tech!**
-- ⚡ Fun fact: I build cool things with code, and break them just to learn how to fix them again! 😄
+##  About Me:
+-  I’m currently working on: **Embedded Systems, Java DSA, and MERN Stack Projects**
+-  I’m looking to collaborate on: **Open Source IoT & Web Projects**
+-  I’m looking for help with: **Advanced Java, React Animations, and Competitive Programming**
+-  I’m currently learning: **Spring Boot, Next.js 14, and System Design**
+-  Ask me about: **C, Java, Web Development, Arduino, or anything tech!**
+-  Fun fact: I build cool things with code, and break them just to learn how to fix them again! 
 
 ---
 
-## 💻 Tech Stack:
+##  Tech Stack:
 <p align="center">
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white"/>
   <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
@@ -30,13 +30,6 @@
 
 ---
 
-## 🚀 Projects
-- 🔌 **IoT-Based Line Follower Robot** – PID-controlled robot with TB6612 & analog sensors  
-- 🌐 **Portfolio Website** – Responsive and minimal portfolio using Next.js  
-- 📊 **Postfix Calculator in C** – Stack-based calculator handling expressions without STL  
-- 🧠 **DSA Library in Java** – Custom implementation of LinkedList, Stack, Queue, Tree, and Graph  
-
----
 
 ## 📈 GitHub Stats
 <p align="center">
